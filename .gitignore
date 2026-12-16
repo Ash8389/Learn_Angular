@@ -1,0 +1,29 @@
+# Dependencies in all Angular projects
+**/node_modules/
+
+# Angular build output
+**/dist/
+**/out-tsc/
+
+# Angular cache
+**/.angular/
+
+# Test coverage
+**/coverage/
+
+# Logs
+**/*.log
+
+# Environment files containing secrets
+**/.env
+**/.env.*
+
+# IDE
+**/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# gitignore
+*/.gitignore
