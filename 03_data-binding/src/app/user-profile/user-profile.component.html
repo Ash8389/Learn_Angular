@@ -1,0 +1,19 @@
+<h1>User profile review</h1>
+
+<p>Name:</p>
+<p>{{ username }}</p>
+
+<input [(ngModel)]="username" />
+
+<div>
+  <p>{{ count }}</p>
+  <button (click)="increment()">Increment(+)</button>
+
+  <button (click)="setZero()">Set count to zero</button>
+</div>
+
+<div>
+  <button [disabled]="isActive" (click)="toggleHide()">
+    Click to hide this button
+  </button>
+</div>

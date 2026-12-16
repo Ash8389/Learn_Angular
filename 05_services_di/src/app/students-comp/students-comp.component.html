@@ -1,0 +1,26 @@
+<h1>Students:</h1>
+
+<div>
+  @for (student of students; track student.id) {
+    <p>Name : {{ student.name }} ---> Marks: {{ student.marks }}</p>
+  } @empty {
+    <div>
+      <p>No students Found</p>
+    </div>
+  }
+</div>
+
+<div>
+  <h3>Topper: {{ getTopper().name }}</h3>
+</div>
+
+<input type="number" [(ngModel)]="id" />
+<button (click)="getStudentById()">GetStudent</button>
+
+@if (searched) {
+  @if (studentById) {
+    <p>Name : {{ studentById.name }} --- Marks : {{ studentById.marks }}</p>
+  } @else {
+    <p>Student Not Found!</p>
+  }
+}

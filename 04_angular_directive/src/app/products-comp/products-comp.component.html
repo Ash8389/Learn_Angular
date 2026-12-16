@@ -1,0 +1,20 @@
+<div>
+  <h2>Our Products:</h2>
+
+  @for (pro of products; track pro.id) {
+    <div [ngStyle]="{ color: pro.inStock ? 'green' : 'red' }">
+      <span>
+        {{ pro.name }} -------------
+        @if (pro.inStock) {
+          <span>Available</span>
+        } @else {
+          <span>Out Of Stock</span>
+        }
+      </span>
+
+      <p>Price: {{ pro.price }}</p>
+    </div>
+  } @empty {
+    <h6>No Product Found</h6>
+  }
+</div>
