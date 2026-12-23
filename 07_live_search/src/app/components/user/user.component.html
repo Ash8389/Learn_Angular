@@ -1,0 +1,17 @@
+<h2>Product Searach</h2>
+
+<input
+  type="text"
+  [formControl]="searchControl"
+  placeholder="Search products..."
+/>
+
+@if (userResponse$ | async; as response) {
+  @for (user of response.users; track user.id) {
+    <div class="user">
+      <h3>{{ user.firstName }} {{ user.lastName }}</h3>
+    </div>
+  } @empty {
+    <p>No user found.</p>
+  }
+}
