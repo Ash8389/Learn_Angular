@@ -5,6 +5,8 @@ export interface Product {
   category: string;
   price: number;
   brand: string;
+  isDeleted: boolean;
+  deletedOn: any;
 }
 
 export interface ProductsResponse {

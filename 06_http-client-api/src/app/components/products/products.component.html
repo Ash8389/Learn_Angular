@@ -13,3 +13,22 @@
     }
   </ol>
 </div>
+
+<div>
+  <input type="number" [(ngModel)]="productId" />
+  <button (click)="deleteProduct()" [disabled]="deleteStatus === 'loading'">
+    @if (deleteStatus === "loading") {
+      Deleting...
+    } @else {
+      Delete Product
+    }
+  </button>
+
+  @if (deleteStatus === "error") {
+    <p>Please enter a valid ID or try again!</p>
+  }
+
+  @if (deleteStatus === "success") {
+    <p>Product deleted</p>
+  }
+</div>
